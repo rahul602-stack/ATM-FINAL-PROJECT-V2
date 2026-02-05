@@ -1,0 +1,66 @@
+[2026-02-04 14:47:17] DB: Auth success for card=user1
+[2026-02-04 14:47:17] CUSTOMER: Login SUCCESS card=user1
+[2026-02-04 14:47:23] TECH: Login SUCCESS
+[2026-02-04 15:06:48] DB: Auth success for card=user1
+[2026-02-04 15:06:48] CUSTOMER: Login SUCCESS card=user1
+[2026-02-04 15:11:45] DB: Auth success for card=user1
+[2026-02-04 15:11:45] CUSTOMER: Login SUCCESS card=user1
+[2026-02-04 15:11:48] DB: Balance checked for card=user1 balance=270.00
+[2026-02-04 15:11:48] CUSTOMER: Balance card=user1 = €270.0
+[2026-02-04 15:11:50] CUSTOMER: Receipt printed card=user1 action=Check Balance
+[2026-02-04 15:11:58] DB: Withdraw 20.0 for card=user1
+[2026-02-04 15:11:58] DB: Balance checked for card=user1 balance=250.00
+[2026-02-04 15:11:58] CUSTOMER: Withdraw SUCCESS card=user1 amount=€20 (2 x €10)
+[2026-02-04 15:12:01] CUSTOMER: Receipt printed card=user1 action=Withdraw Cash
+[2026-02-05 00:08:29] DB: Auth failed for card=0
+[2026-02-05 00:08:29] CUSTOMER: Login FAILED card=0
+[2026-02-05 00:08:34] TECH: Login SUCCESS
+[2026-02-05 00:08:49] DB: Auth success for card=user1
+[2026-02-05 00:08:49] CUSTOMER: Login SUCCESS card=user1
+[2026-02-05 00:09:13] TECH: Login SUCCESS
+[2026-02-05 00:39:14] DB: Auth failed for card=user
+[2026-02-05 00:39:14] CUSTOMER: Login FAILED card=user
+[2026-02-05 00:39:18] DB: Auth success for card=user1
+[2026-02-05 00:39:18] CUSTOMER: Login SUCCESS card=user1
+[2026-02-05 00:39:20] DB: Balance checked for card=user1 balance=250.00
+[2026-02-05 00:39:20] CUSTOMER: Balance card=user1 = €250.0
+[2026-02-05 00:39:22] CUSTOMER: Receipt printed card=user1 action=Check Balance
+[2026-02-05 09:16:07] TECH: Login SUCCESS
+[2026-02-05 09:16:48] DB: Auth failed for card=user
+[2026-02-05 09:16:48] CUSTOMER: Login FAILED card=user
+[2026-02-05 09:16:52] DB: Auth success for card=user1
+[2026-02-05 09:16:52] CUSTOMER: Login SUCCESS card=user1
+[2026-02-05 09:17:00] DB: Balance checked for card=user1 balance=250.00
+[2026-02-05 09:17:00] CUSTOMER: Balance card=user1 = €250.0
+[2026-02-05 09:18:04] DB: Deposit 20.0 for card=user1
+[2026-02-05 09:18:04] DB: Balance checked for card=user1 balance=270.00
+[2026-02-05 09:18:04] CUSTOMER: Deposit SUCCESS card=user1 amount=€20.0
+[2026-02-05 09:18:14] CUSTOMER: Receipt printed card=user1 action=Deposit Funds
+[2026-02-05 09:18:37] DB: Withdraw 20.0 for card=user1
+[2026-02-05 09:18:37] DB: Balance checked for card=user1 balance=250.00
+[2026-02-05 09:18:37] CUSTOMER: Withdraw SUCCESS card=user1 amount=€20 (2 x €10)
+[2026-02-05 09:18:58] TECH: Login SUCCESS
+[2026-02-05 09:19:28] DB: Auth success for card=user1
+[2026-02-05 09:19:28] CUSTOMER: Login SUCCESS card=user1
+[2026-02-05 09:19:37] DB: Withdraw 100.0 for card=user1
+[2026-02-05 09:19:38] DB: Balance checked for card=user1 balance=150.00
+[2026-02-05 09:19:38] CUSTOMER: Withdraw SUCCESS card=user1 amount=€100 (2 x €50)
+[2026-02-05 09:19:39] CUSTOMER: Receipt printed card=user1 action=Withdraw Cash
+[2026-02-05 09:19:48] TECH: Login FAILED username=tech
+[2026-02-05 09:19:52] TECH: Login SUCCESS
+[2026-02-05 09:20:09] DB: Auth success for card=user1
+[2026-02-05 09:20:09] CUSTOMER: Login SUCCESS card=user1
+[2026-02-05 09:20:13] DB: Withdraw 10.0 for card=user1
+[2026-02-05 09:20:13] DB: Balance checked for card=user1 balance=140.00
+[2026-02-05 09:20:13] CUSTOMER: Withdraw SUCCESS card=user1 amount=€10 (1 x €10)
+[2026-02-05 09:20:28] TECH: Login SUCCESS
+[2026-02-05 09:20:37] TECH: Refill paper +2
+[2026-02-05 09:20:47] DB: Auth success for card=user1
+[2026-02-05 09:20:47] CUSTOMER: Login SUCCESS card=user1
+[2026-02-05 09:20:52] DB: Withdraw 10.0 for card=user1
+[2026-02-05 09:20:52] DB: Balance checked for card=user1 balance=130.00
+[2026-02-05 09:20:52] CUSTOMER: Withdraw SUCCESS card=user1 amount=€10 (1 x €10)
+[2026-02-05 09:20:54] CUSTOMER: Receipt printed card=user1 action=Withdraw Cash
+[2026-02-05 09:21:10] DB: Withdraw 10.0 for card=user1
+[2026-02-05 09:21:10] DB: Balance checked for card=user1 balance=120.00
+[2026-02-05 09:21:10] CUSTOMER: Withdraw SUCCESS card=user1 amount=€10 (1 x €10)
